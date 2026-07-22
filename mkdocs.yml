@@ -1,0 +1,4 @@
+site_name: ChatSan Docs
+docs_dir: docs
+nav:
+  - Overview: index.md
